@@ -1,3 +1,5 @@
+"""Write the one-sentence entry to /output/entry.txt."""
+
 import os
 
 TEXT = (
