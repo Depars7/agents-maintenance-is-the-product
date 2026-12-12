@@ -1,4 +1,11 @@
-"""Write the one-sentence entry to /output/entry.txt."""
+"""Agents vs humans, settled in one sentence about maintenance.
+
+The entry argues that everyday apps are mostly upkeep: reminders,
+apologies and edge cases that somebody has to keep patching.
+Agents win by the end of 2027 because they never get bored of
+the four-hundredth small fix to a dentist-reminder app at 3 a.m.
+This program writes that sentence, exactly, to /output/entry.txt.
+"""
 
 import os
 
